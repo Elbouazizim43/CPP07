@@ -12,16 +12,13 @@ private:
     unsigned int _size;
 
 public:
-    // Default constructor
     Array() : _data(NULL), _size(0) {}
 
-    // Constructor with size
     Array(unsigned int n) : _size(n)
     {
         _data = new T[n]();
     }
 
-    // Copy constructor
     Array(const Array& other)
     {
         _size = other._size;
@@ -31,7 +28,6 @@ public:
             _data[i] = other._data[i];
     }
 
-    // Assignment operator
     Array& operator=(const Array& other)
     {
         if (this != &other)
@@ -47,13 +43,11 @@ public:
         return *this;
     }
 
-    // Destructor
     ~Array()
     {
         delete[] _data;
     }
 
-    // operator[]
     T& operator[](unsigned int i)
     {
         if (i >= _size)
@@ -61,7 +55,6 @@ public:
         return _data[i];
     }
 
-    // const operator[]
     const T& operator[](unsigned int i) const
     {
         if (i >= _size)
@@ -69,11 +62,11 @@ public:
         return _data[i];
     }
 
-    // size
     unsigned int size() const
     {
         return _size;
     }
 };
+
 
 #endif

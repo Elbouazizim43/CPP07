@@ -2,7 +2,6 @@
 #include <string>
 #include "iter.hpp"
 
-// print
 void printInt(const int &x)
 {
     std::cout << x << " ";
@@ -14,7 +13,6 @@ void increment(int &x)
     x++;
 }
 
-// print string
 void printStr(const std::string &s)
 {
     std::cout << s << " ";

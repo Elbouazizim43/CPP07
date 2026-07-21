@@ -3,7 +3,6 @@
 
 #include <cstddef>
 
-// version non-const
 template <typename T>
 void iter(T* array, const size_t length, void (*f)(T&))
 {
@@ -14,7 +13,6 @@ void iter(T* array, const size_t length, void (*f)(T&))
         f(array[i]);
 }
 
-// version const
 template <typename T>
 void iter(const T* array, const size_t length, void (*f)(const T&))
 {
