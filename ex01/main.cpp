@@ -7,7 +7,6 @@ void printInt(const int &x)
     std::cout << x << " ";
 }
 
-// increment
 void increment(int &x)
 {
     x++;
@@ -15,7 +14,7 @@ void increment(int &x)
 
 void printStr(const std::string &s)
 {
-    std::cout << s << " ";
+        std::cout << s << " ";
 }
 
 int main()

@@ -51,14 +51,14 @@ public:
     T& operator[](unsigned int i)
     {
         if (i >= _size)
-            throw std::exception();
+            throw std::runtime_error("Index out of bounds");
         return _data[i];
     }
 
     const T& operator[](unsigned int i) const
     {
         if (i >= _size)
-            throw std::exception();
+            throw std::runtime_error("Index out of bounds");
         return _data[i];
     }
 

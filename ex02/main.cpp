@@ -1,7 +1,7 @@
 #include <iostream>
 #include "Array.hpp"
 
-#define MAX_VAL 5
+#define MAX_VAL 750
 int main(int, char**)
 {
     Array<int> numbers(MAX_VAL);
@@ -12,31 +12,11 @@ int main(int, char**)
         const int value = rand();
         numbers[i] = value;
         mirror[i] = value;
-        
     }
-    std::cout << "=== Values ===" << std::endl;
-
-for (int i = 0; i < MAX_VAL; i++)
-{
-    std::cout << "numbers[" << i << "] = " << numbers[i]
-              << " | mirror[" << i << "] = " << mirror[i]
-              << std::endl;
-}
-
-    //SCOPE
     {
         Array<int> tmp = numbers;
         Array<int> test(tmp);
-        std::cout << "=== Values ===" << std::endl;
-
-for (int i = 0; i < MAX_VAL; i++)
-{
-    std::cout << "numbers[" << i << "] = " << numbers[i]
-              << " | test[" << i << "] = " << test[i]
-              << std::endl;
-}
     }
-    
 
     for (int i = 0; i < MAX_VAL; i++)
     {
@@ -67,28 +47,6 @@ for (int i = 0; i < MAX_VAL; i++)
     {
         numbers[i] = rand();
     }
-    delete [] mirror;//
-    // return 0;
-
-    Array<std::string> arr(3);
-
-    arr[0] = "hello";
-    arr[1] = "1337";
-    arr[2] = "school";
-
-    for (int i = 0; i < 3; i++)
-        std::cout << arr[i] << std::endl;
-
-
-    Array<int> a;
-
-    std::cout<<"size=" << a.size() << std::endl;
-
-    // for (int i = 0; i < 3; i++)
-    //     a[i] = i * 10;
-
-    // for (int i = 0; i < 3; i++)
-    //     std::cout << a[i] << std::endl;
-
-    // return 0;
+    delete [] mirror;
+    return 0;
 }

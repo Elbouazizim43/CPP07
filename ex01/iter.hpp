@@ -3,24 +3,14 @@
 
 #include <cstddef>
 
-template <typename T>
-void iter(T* array, const size_t length, void (*f)(T&))
+template <typename T, typename func>
+void iter(T* array, const size_t length, func function)
 {
-    if (!array || !f)
+    if (!array || !function)
         return;
 
     for (size_t i = 0; i < length; ++i)
-        f(array[i]);
-}
-
-template <typename T>
-void iter(const T* array, const size_t length, void (*f)(const T&))
-{
-    if (!array || !f)
-        return;
-
-    for (size_t i = 0; i < length; ++i)
-        f(array[i]);
+        function(array[i]);
 }
 
 #endif
